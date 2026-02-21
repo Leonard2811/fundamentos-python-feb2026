@@ -1,0 +1,15 @@
+fundamentos de python
+- Variables
+- Operaciones matematicas basicas
+- Operadores de comparacion
+- Operadores logicos
+- Estructura de comtrol de flujo
+    - Condicionales
+    - Bucles
+- Funciones
+- Estructura de datos
+    - strings
+    - Listas
+    - Tuplas
+    - Diccionarios
+Programacion orientada a objetos
